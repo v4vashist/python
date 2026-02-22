@@ -1,0 +1,7 @@
+{
+    "editor.formatOnSave": true,
+    "code-runner.saveAllFilesBeforeRun": true,
+    "code-runner.saveFileBeforeRun": true,
+    "terminal.integrated.accessibleViewFocusOnCommandExecution": true,
+    "python.terminal.focusAfterLaunch": true
+}
